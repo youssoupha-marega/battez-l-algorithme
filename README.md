@@ -2,7 +2,11 @@
 
 **Avant 6 h, où envoyer un camion pour que les gens trouvent un vélo le matin ?** Tracez votre tournée sur la carte de Montréal, puis rejouez les vrais trajets de la journée contre un algorithme.
 
-![Le jeu : la carte des stations et la tournée](docs/images/jeu.png)
+**[Jouer](https://battez-l-algorithme-8effd31bd166.herokuapp.com/)** · [Documentation](https://battez-l-algorithme-8effd31bd166.herokuapp.com/guide/) · [Essayer l'API](https://battez-l-algorithme-8effd31bd166.herokuapp.com/api/docs)
+
+[![Le jeu : la carte des stations et la tournée](docs/images/jeu.png)](https://battez-l-algorithme-8effd31bd166.herokuapp.com/)
+
+La première ouverture peut prendre quelques secondes : le petit serveur se réveille.
 
 > Projet indépendant, sans lien avec BIXI Montréal. Tous les résultats viennent d'une simulation.
 
