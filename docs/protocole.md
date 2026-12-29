@@ -60,3 +60,12 @@ L'algorithme avec A est retenu si, face à la règle simple :
 B remplace A seulement s'il évite 5 % d'échecs de plus, avec un intervalle qui exclut zéro.
 
 Si l'algorithme perd, l'adversaire du jeu devient la règle simple, et tous les chiffres sont publiés quand même.
+
+## Réglages, figés avant d'ouvrir le test
+
+Faits sur mai et juin 2026 seulement (41 matinées) :
+
+- La première recherche ignorait qu'une station pleine déborde sur ses voisines. L'algorithme optimise maintenant le rejeu complet des scénarios.
+- Deux règles simples ont été essayées. L'adversaire est la plus forte : celle qui compte tous les vélos gagnés ou perdus dans la matinée (440 échecs par jour, contre 447 pour l'autre).
+- Le plafond est une recherche, pas un maximum prouvé.
+- L'intervalle porte sur le rapport des échecs évités, moins 1.

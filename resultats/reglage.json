@@ -1,0 +1,70 @@
+{
+ "jours": 41,
+ "echecs_par_jour": {
+  "50 %": {
+   "rien": 476.78,
+   "simple": 440.27,
+   "simple_debordement": 447.2,
+   "algo_a": 395.2,
+   "algo_b": 390.63,
+   "plafond": 372.41
+  },
+  "35 %": {
+   "rien": 401.66,
+   "simple": 358.0,
+   "simple_debordement": 369.02,
+   "algo_a": 329.71,
+   "algo_b": 329.73,
+   "plafond": 323.54
+  },
+  "65 %": {
+   "rien": 595.98,
+   "simple": 565.63,
+   "simple_debordement": 573.07,
+   "algo_a": 531.44,
+   "algo_b": 527.88,
+   "plafond": 521.02
+  },
+  "au hasard": {
+   "rien": 506.12,
+   "simple": 466.05,
+   "simple_debordement": 477.07,
+   "algo_a": 432.34,
+   "algo_b": 430.32,
+   "plafond": 425.32
+  }
+ },
+ "algo_a_contre_simple": {
+  "gain": 1.2345,
+  "bas": 1.0026,
+  "haut": 1.4995,
+  "mois_gagnes": 2,
+  "mois": 2,
+  "jours_gagnes": 40,
+  "jours_egaux": 0,
+  "jours": 41,
+  "avantage_par_jour_selon_stock": {
+   "35 %": 28.29,
+   "65 %": 34.2,
+   "au hasard": 33.71
+  },
+  "accepte": true
+ },
+ "algo_b_contre_algo_a": {
+  "gain": 0.0559,
+  "bas": -0.0097,
+  "haut": 0.1324,
+  "mois_gagnes": 1,
+  "mois": 2,
+  "jours_gagnes": 24,
+  "jours_egaux": 3,
+  "jours": 41,
+  "avantage_par_jour_selon_stock": {
+   "35 %": -0.02,
+   "65 %": 3.56,
+   "au hasard": 2.02
+  },
+  "accepte": false
+ },
+ "retenu": "algo_a"
+}

@@ -1,0 +1,292 @@
+{
+ "choix": {
+  "dans_la_zone": 518,
+  "sans_capacite": 404,
+  "position_douteuse": 0,
+  "trop_chargee": 2,
+  "candidates": 112,
+  "retenues": 40
+ },
+ "stations": [
+  {
+   "nom": "McTavish / Sherbrooke",
+   "lat": 45.50278,
+   "lon": -73.57589,
+   "capacite": 54,
+   "desequilibre_2025": 61.7
+  },
+  {
+   "nom": "de Maisonneuve / Aylmer (ouest)",
+   "lat": 45.50517,
+   "lon": -73.57065,
+   "capacite": 37,
+   "desequilibre_2025": 47.3
+  },
+  {
+   "nom": "de la Commune / St-Sulpice",
+   "lat": 45.50424,
+   "lon": -73.55347,
+   "capacite": 47,
+   "desequilibre_2025": 40.1
+  },
+  {
+   "nom": "Square Viger (Berri / Viger)",
+   "lat": 45.51217,
+   "lon": -73.55482,
+   "capacite": 29,
+   "desequilibre_2025": 37.3
+  },
+  {
+   "nom": "de Maisonneuve / Mansfield (sud)",
+   "lat": 45.50206,
+   "lon": -73.57349,
+   "capacite": 27,
+   "desequilibre_2025": 36.7
+  },
+  {
+   "nom": "Viger / Chenneville",
+   "lat": 45.50538,
+   "lon": -73.56094,
+   "capacite": 37,
+   "desequilibre_2025": 34.6
+  },
+  {
+   "nom": "Ste-Catherine / Union",
+   "lat": 45.5037,
+   "lon": -73.56942,
+   "capacite": 37,
+   "desequilibre_2025": 32.5
+  },
+  {
+   "nom": "René-Lévesque / Papineau",
+   "lat": 45.52088,
+   "lon": -73.55001,
+   "capacite": 35,
+   "desequilibre_2025": 30.6
+  },
+  {
+   "nom": "Place Ville-Marie (Robert-Bourassa / René-Lévesque)",
+   "lat": 45.50218,
+   "lon": -73.56825,
+   "capacite": 33,
+   "desequilibre_2025": 29.6
+  },
+  {
+   "nom": "Métro St-Laurent (de Maisonneuve / St-Laurent)",
+   "lat": 45.51075,
+   "lon": -73.56512,
+   "capacite": 24,
+   "desequilibre_2025": 29.5
+  },
+  {
+   "nom": "de Maisonneuve / Mansfield (nord)",
+   "lat": 45.50239,
+   "lon": -73.57334,
+   "capacite": 19,
+   "desequilibre_2025": 28.4
+  },
+  {
+   "nom": "de Maisonneuve / Aylmer (est)",
+   "lat": 45.50539,
+   "lon": -73.57043,
+   "capacite": 21,
+   "desequilibre_2025": 27.9
+  },
+  {
+   "nom": "McGill / Place d'Youville",
+   "lat": 45.50001,
+   "lon": -73.55625,
+   "capacite": 29,
+   "desequilibre_2025": 26.3
+  },
+  {
+   "nom": "Jeanne-Mance / René-Lévesque",
+   "lat": 45.50654,
+   "lon": -73.56468,
+   "capacite": 53,
+   "desequilibre_2025": 26.1
+  },
+  {
+   "nom": "St-Grégoire / Christophe-Colomb",
+   "lat": 45.53256,
+   "lon": -73.58994,
+   "capacite": 39,
+   "desequilibre_2025": -22.8
+  },
+  {
+   "nom": "de Maisonneuve / de Bleury",
+   "lat": 45.5071,
+   "lon": -73.56908,
+   "capacite": 36,
+   "desequilibre_2025": 22.0
+  },
+  {
+   "nom": "de la Commune / Place Jacques-Cartier",
+   "lat": 45.50761,
+   "lon": -73.55184,
+   "capacite": 81,
+   "desequilibre_2025": 21.4
+  },
+  {
+   "nom": "Duluth / de l'Esplanade",
+   "lat": 45.51509,
+   "lon": -73.58109,
+   "capacite": 27,
+   "desequilibre_2025": -20.7
+  },
+  {
+   "nom": "Messier / Rachel",
+   "lat": 45.53452,
+   "lon": -73.56532,
+   "capacite": 27,
+   "desequilibre_2025": -20.5
+  },
+  {
+   "nom": "Laurier / de Brébeuf",
+   "lat": 45.53255,
+   "lon": -73.58468,
+   "capacite": 61,
+   "desequilibre_2025": -19.9
+  },
+  {
+   "nom": "Robert-Bourassa / St-Maurice",
+   "lat": 45.49848,
+   "lon": -73.56085,
+   "capacite": 23,
+   "desequilibre_2025": 19.4
+  },
+  {
+   "nom": "Roy / St-André",
+   "lat": 45.52156,
+   "lon": -73.57046,
+   "capacite": 23,
+   "desequilibre_2025": -19.3
+  },
+  {
+   "nom": "Dorion / Ontario",
+   "lat": 45.52701,
+   "lon": -73.55823,
+   "capacite": 31,
+   "desequilibre_2025": -19.2
+  },
+  {
+   "nom": "Parthenais / du Mont-Royal",
+   "lat": 45.53647,
+   "lon": -73.57158,
+   "capacite": 45,
+   "desequilibre_2025": -19.0
+  },
+  {
+   "nom": "du Mont-Royal / Clark",
+   "lat": 45.51941,
+   "lon": -73.58685,
+   "capacite": 39,
+   "desequilibre_2025": -18.3
+  },
+  {
+   "nom": "Place du Canada (Peel / des Canadiens-de-Montréal)",
+   "lat": 45.4978,
+   "lon": -73.56825,
+   "capacite": 23,
+   "desequilibre_2025": 18.2
+  },
+  {
+   "nom": "de la Commune / McGill",
+   "lat": 45.49863,
+   "lon": -73.55275,
+   "capacite": 56,
+   "desequilibre_2025": 18.1
+  },
+  {
+   "nom": "Émile-Duployé / Sherbrooke",
+   "lat": 45.5272,
+   "lon": -73.56458,
+   "capacite": 53,
+   "desequilibre_2025": -17.7
+  },
+  {
+   "nom": "des Érables / Rachel",
+   "lat": 45.5335,
+   "lon": -73.56693,
+   "capacite": 31,
+   "desequilibre_2025": -16.6
+  },
+  {
+   "nom": "Cartier / Marie-Anne",
+   "lat": 45.5328,
+   "lon": -73.5719,
+   "capacite": 27,
+   "desequilibre_2025": -16.0
+  },
+  {
+   "nom": "Émile-Duployé / Rachel",
+   "lat": 45.52967,
+   "lon": -73.56985,
+   "capacite": 41,
+   "desequilibre_2025": -15.9
+  },
+  {
+   "nom": "Wellington / Queen",
+   "lat": 45.4977,
+   "lon": -73.55534,
+   "capacite": 21,
+   "desequilibre_2025": 14.8
+  },
+  {
+   "nom": "de Bordeaux / Gilford",
+   "lat": 45.53609,
+   "lon": -73.57617,
+   "capacite": 23,
+   "desequilibre_2025": -14.6
+  },
+  {
+   "nom": "Laurier / St-Denis",
+   "lat": 45.52715,
+   "lon": -73.58944,
+   "capacite": 37,
+   "desequilibre_2025": -12.9
+  },
+  {
+   "nom": "Marquette / du Mont-Royal (sud)",
+   "lat": 45.53206,
+   "lon": -73.5751,
+   "capacite": 45,
+   "desequilibre_2025": -12.6
+  },
+  {
+   "nom": "Garnier / du Mont-Royal",
+   "lat": 45.53076,
+   "lon": -73.57618,
+   "capacite": 23,
+   "desequilibre_2025": -12.3
+  },
+  {
+   "nom": "des Érables / Laurier",
+   "lat": 45.53849,
+   "lon": -73.57764,
+   "capacite": 37,
+   "desequilibre_2025": -12.1
+  },
+  {
+   "nom": "Métro Frontenac (Ontario / du Havre)",
+   "lat": 45.53371,
+   "lon": -73.55218,
+   "capacite": 23,
+   "desequilibre_2025": 11.9
+  },
+  {
+   "nom": "Rachel / de Brébeuf",
+   "lat": 45.52691,
+   "lon": -73.5727,
+   "capacite": 29,
+   "desequilibre_2025": -11.8
+  },
+  {
+   "nom": "Bishop / de Maisonneuve",
+   "lat": 45.4972,
+   "lon": -73.57777,
+   "capacite": 35,
+   "desequilibre_2025": 11.7
+  }
+ ]
+}
