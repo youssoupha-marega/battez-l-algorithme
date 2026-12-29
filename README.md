@@ -1,0 +1,33 @@
+# Battez l'algorithme
+
+**Avant 6 h, où envoyer un camion pour que les gens trouvent un vélo le matin ?** Tracez votre tournée sur la carte de Montréal, puis rejouez les vrais trajets de la journée contre un algorithme.
+
+![Le jeu : la carte des stations et la tournée](docs/images/jeu.png)
+
+> Projet indépendant, sans lien avec BIXI Montréal. Tous les résultats viennent d'une simulation.
+
+## Ce qu'on peut vérifier
+
+- **85 matinées jamais vues.** L'algorithme évite 95 échecs par matin sur 532, contre 39 pour une règle simple. Un échec, c'est un départ sans vélo ou un retour sans place.
+- **Les défaites.** Il perd 2 matinées sur 85, et l'une d'elles est dans le jeu.
+- **La règle de décision** a été [enregistrée avant le test](docs/protocole.md).
+- **Un essai qui n'a pas aidé.** Ajouter la météo et des arbres de décision n'apporte pas de gain prouvé.
+- **Le même calcul partout.** Un test vérifie que le jeu redonne les chiffres publiés.
+
+Un seul camion ne règle pas tout : il reste 437 échecs. [Toutes les limites](docs/resultats.md)
+
+## Comment c'est fait
+
+- **Recherche de tournée :** Python et Numba, programmation dynamique puis recherche locale sur 20 scénarios.
+- **API :** FastAPI, avec sa page d'essai.
+- **Interface :** React, TypeScript et Leaflet.
+- **Documentation :** MkDocs, servie avec le site.
+- **Automatisation :** GitHub Actions pour les tests et la mise en ligne.
+
+Pour l'installer, suivez [Relancer chez soi](docs/relancer.md).
+
+## Données et licences
+
+Trajets et stations : [BIXI Montréal](https://bixi.com/fr/donnees-ouvertes/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), réduits à 40 stations et aux matins ouvrés. Météo : [Open-Meteo](https://open-meteo.com), CC BY 4.0. Carte : [OpenStreetMap](https://www.openstreetmap.org/copyright). Les fichiers de `donnees/` et `resultats/` en sont tirés et suivent ces licences. Seul le code est sous licence [MIT](LICENSE).
+
+Réalisé par [Youssoupha Marega](https://www.youssouphamarega.com).

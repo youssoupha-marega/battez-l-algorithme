@@ -75,15 +75,20 @@ def appliquer(tournee, stock: list[int], capacites: list[int]) -> list[int]:
     return stock
 
 
-def rejouer(evenements, stock: list[int], capacites: list[int], voisins: list[list[int]]) -> dict:
+def rejouer(evenements, stock: list[int], capacites: list[int], voisins, pas: int = 0) -> dict:
     """Rejoue les vrais trajets dans l'ordre.
 
     `evenements` : (seconde, sens, station, trajet), avec sens = -1 au départ et 1 au retour.
+    `pas` : si donné, garde aussi une image des stations toutes les `pas` secondes.
     """
     stock, refuses = list(stock), set()
     sans_velo, sans_place = [0] * len(stock), [0] * len(stock)
     sortis = entres = 0
-    for _, sens, station, trajet in evenements:
+    images, suivante = [], DEBUT
+    for seconde, sens, station, trajet in evenements:
+        while pas and seconde >= suivante:
+            images.append({"stock": list(stock), "echecs": sum(sans_velo) + sum(sans_place)})
+            suivante += pas
         if sens < 0:
             if stock[station]:
                 stock[station] -= 1
@@ -99,7 +104,11 @@ def rejouer(evenements, stock: list[int], capacites: list[int], voisins: list[li
                     continue
             stock[station] += 1
             entres += 1
+    while pas and suivante <= FIN:
+        images.append({"stock": list(stock), "echecs": sum(sans_velo) + sum(sans_place)})
+        suivante += pas
     return {
+        "images": images,
         "echecs": sum(sans_velo) + sum(sans_place),
         "sans_velo": sans_velo,
         "sans_place": sans_place,

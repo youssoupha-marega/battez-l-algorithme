@@ -36,9 +36,12 @@ def jouer(tache) -> dict:
     voisins, stock = voisinage(temps), stock_depart(stations)
     n = len(stations)
     reel = {
-        c: np.array([e[k] for e in evenements]) for c, k in (("sens", 1), ("station", 2), ("trajet", 3))
+        c: np.array([e[k] for e in evenements])
+        for c, k in (("sens", 1), ("station", 2), ("trajet", 3))
     }
-    net = [float(np.mean([m["sens"][m["station"] == i].sum() for m in scenarios])) for i in range(n)]
+    net = [
+        float(np.mean([m["sens"][m["station"] == i].sum() for m in scenarios])) for i in range(n)
+    ]
 
     def chercher(liste, essais=6000):
         return optimiser(liste, stock, capacites, temps, voisins, graine, essais)
@@ -51,7 +54,12 @@ def jouer(tache) -> dict:
         "algo_b": chercher(ajuster(scenarios, prevu, graine)),
         "plafond": chercher([reel], 60_000),
     }
-    ligne = {"jour": f"{jour:%Y-%m-%d}", "tournees": tournees, "echecs": {}, "velos": len(evenements)}
+    ligne = {
+        "jour": f"{jour:%Y-%m-%d}",
+        "tournees": tournees,
+        "echecs": {},
+        "velos": len(evenements),
+    }
     for nom in STOCKS:
         depart = stock_reel(nom, stations, graine)
         ligne["echecs"][nom] = {}

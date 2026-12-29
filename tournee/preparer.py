@@ -45,7 +45,12 @@ def lire(annee: int) -> tuple[pd.DataFrame, pd.DataFrame]:
             matin &= t0.dt.dayofweek < 5
             trajets.append(
                 pd.DataFrame(
-                    {"dep": lot["STARTSTATIONNAME"], "arr": lot["ENDSTATIONNAME"], "t0": t0, "t1": t1}
+                    {
+                        "dep": lot["STARTSTATIONNAME"],
+                        "arr": lot["ENDSTATIONNAME"],
+                        "t0": t0,
+                        "t1": t1,
+                    }
                 )[matin]
             )
     return pd.concat(trajets, ignore_index=True), pd.concat(stations).drop_duplicates()
@@ -98,8 +103,8 @@ def matinees(trajets: pd.DataFrame, noms: list[str]) -> pd.DataFrame:
         seconde = (e[heure] - jour).dt.total_seconds()
         # Un retour compte le jour où le vélo est rendu, même s'il est parti avant 6 h.
         lignes = pd.DataFrame(
-            {"jour": jour, "seconde": seconde.round(1), "sens": sens, "station": e[station].astype(int),
-             "trajet": e["index"]}
+            {"jour": jour, "seconde": seconde.round(1), "sens": sens,
+             "station": e[station].astype(int), "trajet": e["index"]}
         )  # fmt: skip
         morceaux.append(lignes[(seconde >= DEBUT) & (seconde < FIN)])
     return pd.concat(morceaux).sort_values(["jour", "seconde", "sens"], kind="stable")

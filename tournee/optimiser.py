@@ -188,7 +188,9 @@ def permise(ordre, plan, k, stock, capacites, temps):
 
 
 @njit(cache=True, nogil=True)
-def affiner(ordre, plan, k, sens, station, lien, bornes, stock, capacites, voisins, temps, essais, graine):
+def affiner(
+    ordre, plan, k, sens, station, lien, bornes, stock, capacites, voisins, temps, essais, graine
+):
     np.random.seed(graine)
     n = len(stock)
     refuse = np.zeros(len(sens), np.bool_)
