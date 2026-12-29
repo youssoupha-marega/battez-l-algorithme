@@ -10,6 +10,12 @@ La première ouverture peut prendre quelques secondes : le petit serveur se rév
 
 > Projet indépendant, sans lien avec BIXI Montréal. Tous les résultats viennent d'une simulation.
 
+## Le problème et la solution
+
+- **Le problème :** Le matin, les vélos partagés se vident dans certains quartiers et s'entassent dans d'autres. Des gens ne trouvent ni vélo ni place.
+- **La solution :** Un algorithme trace la tournée d'un camion avant 6 h. Un jeu vous met face à lui.
+- **Le résultat :** En simulation, il évite 95 départs ou retours ratés sur 532 par matin.
+
 ## Ce qu'on peut vérifier
 
 - **85 matinées jamais vues.** L'algorithme évite 95 échecs par matin sur 532, contre 39 pour une règle simple. Un échec, c'est un départ sans vélo ou un retour sans place.
