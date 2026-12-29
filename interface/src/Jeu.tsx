@@ -49,7 +49,7 @@ function Preparation({ partie, jouer }: { partie: Partie; jouer: (a: Arret[]) =>
           <span><i className="pastille arrive" />Se remplit le matin : prenez des vélos</span>
           <span><i className="pastille part" />Se vide le matin : déposez des vélos</span>
         </p>
-        <p className="note">Le nombre est le gain ou la perte de vélos prévu entre 6 h et 10 h, selon les 20 derniers matins ouvrés.</p>
+        <p className="note">Le nombre est le gain ou la perte de vélos prévu entre 6 h et 10 h, selon les 20 derniers matins ouvrés. Zoomez au centre-ville pour séparer les stations.</p>
       </div>
       <div className="panneau">
         <h2>Votre tournée</h2>
@@ -78,7 +78,7 @@ function Preparation({ partie, jouer }: { partie: Partie; jouer: (a: Arret[]) =>
         </ol>
         <p className="etat" aria-live="polite">{message || (arrets.length ? erreur || `Tournée prête, ${arrets.length} arrêts sur 8 au plus.` : "")}</p>
         <button className="principal" disabled={!arrets.length || !!erreur || attente} onClick={lancer}>
-          {attente ? "Rejeu en cours…" : "Rejouer la vraie matinée"}
+          {attente ? "Rejeu en cours…" : "Rejouer les trajets de ce matin-là"}
         </button>
         {arrets.length > 0 && <button className="discret" onClick={() => setArrets([])}>Recommencer</button>}
       </div>
@@ -178,7 +178,8 @@ export function Jeu() {
         <h1>Où envoyer le camion de vélos ?</h1>
         <p>
           Le matin, les vélos partagés quittent le Plateau et s'entassent au centre-ville. Vous avez un camion, huit arrêts et
-          deux heures avant 6 h. Tracez votre tournée, puis rejouez les vrais trajets de la journée.
+          deux heures avant 6 h. Votre but : éviter plus d'échecs que l'algorithme. Un échec, c'est une personne sans vélo au
+          départ ou sans place à l'arrivée.
         </p>
       </header>
       {(liste.erreur || erreur) && <p className="avis">Le jeu ne répond pas. Rechargez la page dans un instant.</p>}

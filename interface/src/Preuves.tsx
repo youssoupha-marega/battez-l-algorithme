@@ -52,13 +52,15 @@ export function Preuves() {
     <>
       <header className="entete">
         <h1>L'algorithme est‑il vraiment bon ?</h1>
-        <p>Il a été jugé sur {e.jours} matinées de juillet à octobre 2026, qu'il n'avait jamais vues.</p>
+        <p>Dans notre simulation, il a été jugé sur les vrais trajets de {e.jours} matinées qu'il n'avait jamais vues, de juillet à
+          octobre 2026. Son adversaire, la règle simple, va du plus gros surplus vers un gros manque proche.</p>
       </header>
       <div className="chiffres">
         <div><b>{un(base.rien - base.algo_a)}</b><span>échecs évités par matin par l'algorithme, sur {un(base.rien)}</span></div>
         <div><b>{un(base.rien - base.simple)}</b><span>échecs évités par matin par la règle simple</span></div>
         <div><b>{c.jours_gagnes} sur {c.jours}</b><span>matinées gagnées par l'algorithme</span></div>
       </div>
+      <p className="note">Chiffres arrondis.</p>
       <section>
         <h2>Chaque matinée, défaites comprises</h2>
         <Nuage jours={e.evites_par_jour} />
