@@ -26,6 +26,7 @@ python -m tournee.preparer
 python -m tournee.evaluer reglage
 python -m tournee.evaluer test
 python -m tournee.parties
+python -m tournee.audit
 ```
 
 ## Vérifier le code

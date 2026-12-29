@@ -9,6 +9,7 @@
 ## Ce qu'on peut vérifier
 
 - **85 matinées jamais vues.** L'algorithme évite 95 échecs par matin sur 532, contre 39 pour une règle simple. Un échec, c'est un départ sans vélo ou un retour sans place.
+- **Un contrôle plus dur.** La règle simple est un adversaire faible. Face à une règle plus forte, essayée après le test sur mai et juin seulement, l'avantage tombe de 123 % à 41 %.
 - **Les défaites.** Il perd 2 matinées sur 85, et l'une d'elles est dans le jeu.
 - **La règle de décision** a été [enregistrée avant le test](docs/protocole.md).
 - **Un essai qui n'a pas aidé.** Ajouter la météo et des arbres de décision n'apporte pas de gain prouvé.

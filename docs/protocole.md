@@ -69,3 +69,7 @@ Faits sur mai et juin 2026 seulement (41 matinées) :
 - Deux règles simples ont été essayées. L'adversaire est la plus forte : celle qui compte tous les vélos gagnés ou perdus dans la matinée (440 échecs par jour, contre 447 pour l'autre).
 - Le plafond est une recherche, pas un maximum prouvé.
 - L'intervalle porte sur le rapport des échecs évités, moins 1.
+
+## Ajout après le test
+
+Notre règle simple est un adversaire faible. Après le test, une règle plus forte a été essayée sur mai et juin seulement : l'avantage de l'algorithme y tombe de 123 % à 41 %. Elle n'a pas été jouée sur le test et ne change pas la décision. Elle devient l'adversaire officiel sur des mois nouveaux, dès leur publication.

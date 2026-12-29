@@ -141,7 +141,7 @@ function Fin({ partie, v, rejouer, suivante }: { partie: Partie; v: Verdict; rej
           ))}
         </div>
         <p className="note">
-          Sans camion, notre rejeu compte {v.rien.echecs} échecs ce matin-là : quelqu'un sans vélo au départ, ou sans place à l'arrivée.
+          Sans camion, notre rejeu compte {v.rien.echecs} échecs ce matin-là : un départ sans vélo ou un retour sans place.
         </p>
         <p>Voir la tournée de :</p>
         <div className="choix" role="group" aria-label="Tournée affichée">
@@ -178,8 +178,8 @@ export function Jeu() {
         <h1>Où envoyer le camion de vélos ?</h1>
         <p>
           Le matin, les vélos partagés quittent le Plateau et s'entassent au centre-ville. Vous avez un camion, huit arrêts et
-          deux heures avant 6 h. Votre but : éviter plus d'échecs que l'algorithme. Un échec, c'est une personne sans vélo au
-          départ ou sans place à l'arrivée.
+          deux heures avant 6 h. Votre but : éviter plus d'échecs que l'algorithme. Dans la simulation, un échec est un départ sans
+          vélo ou un retour sans place.
         </p>
       </header>
       {(liste.erreur || erreur) && <p className="avis">Le jeu ne répond pas. Rechargez la page dans un instant.</p>}

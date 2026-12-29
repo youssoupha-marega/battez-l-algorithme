@@ -1,0 +1,11 @@
+{
+ "periode": "reglage",
+ "jours": 41,
+ "echecs_evites_par_jour": {
+  "simple": 36.5,
+  "gloutonne": 57.7,
+  "algo_a": 81.6
+ },
+ "avantage_sur_simple": 1.23,
+ "avantage_sur_gloutonne": 0.41
+}

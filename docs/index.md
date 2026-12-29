@@ -14,7 +14,7 @@
 - **Ce qu'on sait la veille :** les 20 derniers matins ouvrés.
 - **Ce qu'on décide :** les stations, leur ordre et le nombre de vélos.
 - **Ce qu'on mesure :** les échecs évités. Un échec, c'est un départ sans vélo ou un retour sans place.
-- **Résultat :** sur 85 matinées jamais vues, l'algorithme évite 95 échecs par matin sur 532. Une règle simple en évite 39.
+- **Résultat :** sur 85 matinées jamais vues, l'algorithme évite 95 échecs par matin sur 532. Une règle simple, adversaire assez faible, en évite 39. [Voir le contrôle](resultats.md)
 
 ## Comment les pièces s'emboîtent
 

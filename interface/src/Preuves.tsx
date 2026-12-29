@@ -61,6 +61,10 @@ export function Preuves() {
         <div><b>{c.jours_gagnes} sur {c.jours}</b><span>matinées gagnées par l'algorithme</span></div>
       </div>
       <p className="note">Chiffres arrondis.</p>
+      <p>
+        <strong>À savoir :</strong> la règle simple est un adversaire faible. Une règle plus forte a été essayée après le test, sur
+        mai et juin seulement. L'avantage de l'algorithme y tombe de 123 % à 41 %. <a href="/guide/resultats/">Voir le contrôle</a>
+      </p>
       <section>
         <h2>Chaque matinée, défaites comprises</h2>
         <Nuage jours={e.evites_par_jour} />

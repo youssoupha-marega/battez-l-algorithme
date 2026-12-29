@@ -36,7 +36,13 @@ def preparer() -> list[dict]:
                 "simple": lignes[k]["tournees"]["simple"],
                 "attendu": lignes[k]["echecs"]["50 %"],
                 "evenements": [
-                    [int(s), int(sens), int(station), numeros.setdefault(trajet, len(numeros))]
+                    # À la minute : le rejeu n'utilise que l'ordre et des pas de dix minutes.
+                    [
+                        int(s) // 60 * 60,
+                        int(sens),
+                        int(station),
+                        numeros.setdefault(trajet, len(numeros)),
+                    ]
                     for s, sens, station, trajet in evenements
                 ],
             }

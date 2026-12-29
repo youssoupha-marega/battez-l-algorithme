@@ -33,6 +33,7 @@ export function Methode() {
         <p>
           Trajets et stations : <a href="https://bixi.com/fr/donnees-ouvertes/">BIXI Montréal, données ouvertes</a>,{" "}
           <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>. Les trajets ont été réduits à 40 stations, de 6 h à 10 h.
+          Météo de l'essai non retenu : <a href="https://open-meteo.com">Open-Meteo</a>, CC BY 4.0.
           Carte : <a href="https://www.openstreetmap.org/copyright">contributeurs d'OpenStreetMap</a>.
         </p>
       </section>
