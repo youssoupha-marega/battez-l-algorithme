@@ -11,6 +11,7 @@ from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
+from tournee.protection import proteger
 from tournee.regles import (
     ARRET,
     ARRETS,
@@ -147,6 +148,7 @@ app = FastAPI(
     openapi_url="/api/openapi.json",
 )
 app.add_middleware(GZipMiddleware, minimum_size=1000)
+proteger(app)
 
 
 @app.get("/api/parties", tags=["Jeu"], summary="Les matinées à jouer")
