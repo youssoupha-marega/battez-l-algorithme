@@ -14,7 +14,7 @@ Un nombre positif charge des vélos, un nombre négatif les dépose.
 ```python
 import httpx
 
-site = "https://battez-l-algorithme-8effd31bd166.herokuapp.com"
+site = "https://battez-l-algorithme.youssouphamarega.com"
 jour = httpx.get(f"{site}/api/parties").json()[0]
 tournee = {"arrets": [{"station": 0, "velos": 10}, {"station": 14, "velos": -10}]}
 verdict = httpx.post(f"{site}/api/parties/{jour}/jouer", json=tournee).json()
